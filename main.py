@@ -1,5 +1,3 @@
-from src.tools.tools import web_search, scrape_url
-#output = scrape_url("https://www.sciencedaily.com/news/computers_math/artificial_intelligence/")
-#print(output)
-r =web_search.invoke("What is the latest reserach on using AI for climate change mitigation?")
-print(r)
+from src.pipelines.pipeline import run_research_pipeline
+topic = "The impact of AI on the job market in 2026"
+run_research_pipeline(topic)
